@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>越南支付接口 - 越南支付通道解决方案 - TG: @VNDPAYCOM</title>
+    <meta name="description" content="专业越南支付接口(Vietnam Payment API)提供商，支持MoMo, ZaloPay, VietQR及全越银行代收代付。稳定高成功率，24小时技术支持。联系TG: @VNDPAYCOM">
+    <meta name="keywords" content="越南支付接口, 越南支付通道, 越南代收代付, MoMo支付集成, VietQR接口, 东南亚跨境支付, VNDPAYCOM">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .vietnam-gradient {
+            background: linear-gradient(135deg, #da251d 0%, #ffcd00 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans leading-normal tracking-normal">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-red-600 flex items-center">
+                <i class="fas fa-money-bill-transfer mr-2"></i> VNDPAY.COM
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#features" class="hover:text-red-600">通道优势</a>
+                <a href="#methods" class="hover:text-red-600">支付方式</a>
+                <a href="#api" class="hover:text-red-600">API文档</a>
+                <a href="https://t.me/VNDPAYCOM" class="bg-red-600 text-white px-5 py-2 rounded-full hover:bg-red-700 transition">联系我们</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="vietnam-gradient py-20 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4">最稳定的越南支付通道解决方案</h1>
+            <p class="text-xl mb-8 opacity-90">专为跨境电商、游戏出海及数字娱乐打造的越南原生支付接口</p>
+            <div class="flex justify-center space-x-4">
+                <a href="https://t.me/VNDPAYCOM" class="bg-white text-red-600 px-8 py-3 rounded-lg font-bold shadow-lg hover:bg-gray-100 transition">
+                    <i class="fab fa-telegram mr-2"></i> 立即接入 (TG: @VNDPAYCOM)
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="container mx-auto px-6 -mt-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white p-8 rounded-xl shadow-lg text-center card-hover">
+                <div class="text-4xl font-bold text-red-600 mb-2">99.9%</div>
+                <div class="text-gray-600">系统可用性</div>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-lg text-center card-hover">
+                <div class="text-4xl font-bold text-red-600 mb-2">&lt; 2s</div>
+                <div class="text-gray-600">平均回调速度</div>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-lg text-center card-hover">
+                <div class="text-4xl font-bold text-red-600 mb-2">24/7</div>
+                <div class="text-gray-600">技术运维支持</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-20 container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">为什么选择我们的越南支付通道？</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="p-6 bg-white rounded-lg border border-gray-100 shadow-sm">
+                <i class="fas fa-bolt text-3xl text-yellow-500 mb-4"></i>
+                <h3 class="font-bold text-xl mb-2">原生通道</h3>
+                <p class="text-gray-600 text-sm">直接对接越南当地银行和钱包，无中间商，费率更优。</p>
+            </div>
+            <div class="p-6 bg-white rounded-lg border border-gray-100 shadow-sm">
+                <i class="fas fa-shield-alt text-3xl text-blue-500 mb-4"></i>
+                <h3 class="font-bold text-xl mb-2">资金安全</h3>
+                <p class="text-gray-600 text-sm">多重加密机制，确保每一笔 VND 交易都可追溯。 </p>
+            </div>
+            <div class="p-6 bg-white rounded-lg border border-gray-100 shadow-sm">
+                <i class="fas fa-sync text-3xl text-green-500 mb-4"></i>
+                <h3 class="font-bold text-xl mb-2">智能路由</h3>
+                <p class="text-gray-600 text-sm">自动检测银行维护状态，秒级切换可用通道。</p>
+            </div>
+            <div class="p-6 bg-white rounded-lg border border-gray-100 shadow-sm">
+                <i class="fas fa-headset text-3xl text-purple-500 mb-4"></i>
+                <h3 class="font-bold text-xl mb-2">专属服务</h3>
+                <p class="text-gray-600 text-sm">一对一技术对接群，为您扫清集成障碍。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="methods" class="bg-gray-100 py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-12 text-gray-800">支持全越主流支付方式</h2>
+            <div class="flex flex-wrap justify-center gap-8">
+                <div class="bg-white p-6 rounded-lg shadow w-40 h-40 flex flex-col justify-center items-center card-hover">
+                    <span class="text-pink-600 font-bold text-xl mb-2">MoMo</span>
+                    <span class="text-xs text-gray-500 font-medium">越南第一大钱包</span>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow w-40 h-40 flex flex-col justify-center items-center card-hover">
+                    <span class="text-blue-500 font-bold text-xl mb-2">ZaloPay</span>
+                    <span class="text-xs text-gray-500 font-medium">社交生态钱包</span>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow w-40 h-40 flex flex-col justify-center items-center card-hover">
+                    <span class="text-red-500 font-bold text-xl mb-2">VietQR</span>
+                    <span class="text-xs text-gray-500 font-medium">即时银行转账</span>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow w-40 h-40 flex flex-col justify-center items-center card-hover">
+                    <span class="text-green-600 font-bold text-xl mb-2">Napas</span>
+                    <span class="text-xs text-gray-500 font-medium">国家支付网关</span>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow w-40 h-40 flex flex-col justify-center items-center card-hover">
+                    <span class="text-orange-500 font-bold text-xl mb-2">Viettel</span>
+                    <span class="text-xs text-gray-500 font-medium">运营商话费支付</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 text-center">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-6">准备好拓展您的越南业务了吗？</h2>
+            <p class="text-gray-600 mb-10 max-w-2xl mx-auto text-lg">
+                立刻通过 Telegram 与我们的商务总监联系，获取越南支付接口最新的费率方案和演示文档。
+            </p>
+            <a href="https://t.me/VNDPAYCOM" class="bg-red-600 text-white px-10 py-4 rounded-full text-xl font-bold hover:bg-red-700 transition shadow-xl">
+                <i class="fab fa-telegram mr-2"></i> 联系 TG: @VNDPAYCOM
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0 text-left">
+                    <div class="text-xl font-bold text-red-500 mb-2">越南支付接口服务商</div>
+                    <p class="text-gray-400 text-sm">提供专业、稳定、高效的越南本土化支付结算方案。</p>
+                </div>
+                <div class="text-center md:text-right">
+                    <p class="text-sm">Official Telegram: <a href="https://t.me/VNDPAYCOM" class="text-yellow-400">@VNDPAYCOM</a></p>
+                    <p class="text-xs text-gray-500 mt-2">&copy; 2024-2026 Vietnam Payment Solutions. All rights reserved.</p>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-700 text-xs text-gray-500 text-center">
+                越南支付通道 | 越南支付接口 | 越南原生支付 | MoMo支付 | ZaloPay接口 | 越南代收代付通道 | 东南亚跨境结算 | 越南银行直连接口
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
