@@ -4,6 +4,8 @@
 
 商务咨询与技术支持： Telegram: @VNDPAYCOM
 
+https://sites.google.com/view/yuenanzhifu/专业越南支付-越南支付通道-越南支付接口
+
 越南市场支付概况
 在越南进行在线业务，接入本地化支付是提高订单转化率的关键。目前越南市场主要分为以下几大支付版块：
 
