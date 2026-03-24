@@ -1,0 +1,13 @@
+POST /api/v1/create-order
+Host: api.vndpaycom.example
+Content-Type: application/json
+
+{
+    "mch_id": "10001",
+    "out_trade_no": "20240324123456",
+    "amount": "50000",
+    "currency": "VND",
+    "pay_type": "VIETQR",
+    "notify_url": "https://yourdomain.com/notify",
+    "sign": "e10adc3949ba59abbe56e057f20f883e"
+}
